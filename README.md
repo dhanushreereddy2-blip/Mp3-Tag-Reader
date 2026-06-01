@@ -1,12 +1,12 @@
-## 🎵 MP3 Tag Reader (C)
+- 🎵 MP3 Tag Reader (C)
 
 This project implements an MP3 Tag Reader in C to read and display metadata information stored in MP3 audio files such as title, artist, album, genre, and year.
 
-## 📌 Description
+- 📌 Description
 
 The MP3 Tag Reader project is a C-based application used to read and display metadata information stored in MP3 audio files. It extracts ID3 tags such as song title, artist name, album name, genre, and year from an MP3 file and displays them to the user. This project helps in understanding file handling, string manipulation, structures, and binary file operations in C programming.
 
-## ⭐ Features
+- ⭐ Features
 
 - 🎶 Read MP3 metadata tags
 - 🧑 Display artist name
@@ -16,7 +16,7 @@ The MP3 Tag Reader project is a C-based application used to read and display met
 - ⚡ Fast and efficient processing
 - 📁 Uses binary file handling in C
 
-## 🛠️ Technologies Used
+- 🛠️ Technologies Used
 
 - Programming Language: C
 - Concepts Used:
@@ -27,7 +27,7 @@ The MP3 Tag Reader project is a C-based application used to read and display met
 - String Manipulation
 - Command Line Arguments
 
-  ## 📂 Project Structure
+- 📂 Project Structure
 
 
 - MP3-Tag-Reader
@@ -44,7 +44,7 @@ The MP3 Tag Reader project is a C-based application used to read and display met
 - └── Makefile        -> Build automation file
 
 
-## ⚙️ How It Works
+- ⚙️ How It Works
 
 - User provides the MP3 file name through command line arguments.
 - The program opens the MP3 file in binary mode.
